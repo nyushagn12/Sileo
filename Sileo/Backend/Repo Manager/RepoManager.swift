@@ -79,6 +79,7 @@ final class RepoManager {
         if !UserDefaults.standard.bool(forKey: "Sileo.DefaultRepo") {
             UserDefaults.standard.set(true, forKey: "Sileo.DefaultRepo")
             addRepos(with: [
+                URL(string: "https://raw.githubusercontent.com/nyushagn12/Hvrizxn-Repo/repo/")!,
                 URL(string: "https://havoc.app")!,
                 URL(string: "https://repo.chariz.com")!
             ])

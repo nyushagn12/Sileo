@@ -122,13 +122,13 @@ export EXPANDED_CODE_SIGN_IDENTITY_NAME =
 STRIP = xcrun strip
 
 ifneq ($(MAC), 1)
-export PRODUCT_BUNDLE_IDENTIFIER = "org.coolstar.SileoStore"
-SILEO_ID   = org.coolstar.sileo
+export PRODUCT_BUNDLE_IDENTIFIER = "com.hvrizxn.packages"
+SILEO_ID   = com.hvrizxn.packages
 else
 export PRODUCT_BUNDLE_IDENTIFIER = "sileo"
 SILEO_ID   = sileo
 endif
-export DISPLAY_NAME = "Sileo"
+export DISPLAY_NAME = "Hvrizxn Packages"
 ICON = https:\/\/getsileo.app\/img\/icon.png
 SILEO_NAME = Sileo
 SILEO_APP  = Sileo.app
@@ -142,7 +142,7 @@ SILEO_ID   = sileobeta
 SILEO_APP  = Sileo.app
 else
 export PRODUCT_BUNDLE_IDENTIFIER = "org.coolstar.SileoBeta"
-SILEO_ID   = org.coolstar.sileobeta
+SILEO_ID   = com.hvrizxn.packagesbeta
 SILEO_APP  = Sileo-Beta.app
 endif
 ICON = https:\/\/getsileo.app\/img\/icon.png
@@ -158,7 +158,7 @@ SILEO_ID   = sileonightly
 SILEO_APP  = Sileo.app
 else
 export PRODUCT_BUNDLE_IDENTIFIER = "org.coolstar.SileoNightly"
-SILEO_ID   = org.coolstar.sileonightly
+SILEO_ID   = com.hvrizxn.packagesnightly
 SILEO_APP  = Sileo-Nightly.app
 endif
 export DISPLAY_NAME = "Sileo Nightly"
